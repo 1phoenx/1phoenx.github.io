@@ -1,0 +1,13 @@
+{
+  "name": "aisi-blog",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server 8080 --directory dist"
+  },
+  "dependencies": {
+    "marked": "^18.4.0"
+  }
+}

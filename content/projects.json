@@ -1,0 +1,24 @@
+[
+  {
+    "title": "这个博客",
+    "letter": "B",
+    "status": "active",
+    "description": "用 Markdown + GitHub Actions 构建的个人主页，托管在 GitHub Pages 上。",
+    "link": "https://github.com/1phoenx/1phoenx.github.io",
+    "external": true
+  },
+  {
+    "title": "项目二",
+    "letter": "N",
+    "status": "wip",
+    "description": "在这里展示你的下一个项目：一句话说明它解决了什么问题。",
+    "link": "#"
+  },
+  {
+    "title": "项目三",
+    "letter": "X",
+    "status": "draft",
+    "description": "卡片支持图片或字母占位，改 content/projects.json 即可。",
+    "link": "#"
+  }
+]

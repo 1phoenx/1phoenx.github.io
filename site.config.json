@@ -1,0 +1,17 @@
+{
+  "title": "Phoenix",
+  "titleSecondary": "AISI",
+  "siteTitle": "Phoenix · 个人主页与博客",
+  "description": "Phoenix 的个人主页与博客",
+  "url": "https://aisi.seesea.site",
+  "domain": "aisi.seesea.site",
+  "author": "Phoenix",
+  "github": "https://github.com/1phoenx",
+  "email": "hello@seesea.site",
+  "nav": [
+    { "label": "首页", "href": "/" },
+    { "label": "文章", "href": "/blog/" },
+    { "label": "项目", "href": "/projects/" },
+    { "label": "关于", "href": "/about/" }
+  ]
+}
