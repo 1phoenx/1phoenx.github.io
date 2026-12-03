@@ -1,6 +1,6 @@
 # 1phoenx.github.io
 
-Phoenix 的个人主页与博客。设计参考 [kevinhyj.github.io](https://kevinhyj.github.io) 的极简学术风：白底、单一赤陶色强调（#d95f49）、大标题、卡片网格。
+Phoenix 的个人主页与博客。 极简学术风：白底、单一赤陶色强调（#d95f49）、大标题、卡片网格。
 
 整站是纯静态站点：文章用 Markdown 撰写，推送到 GitHub 后由 GitHub Actions 自动构建并发布到 GitHub Pages，绑定自定义域名 `aisi.seesea.site`。
 
